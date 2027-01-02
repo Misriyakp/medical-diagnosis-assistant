@@ -1,7 +1,10 @@
-tensorflow>=2.22
+tensorflow==2.22.0
+scikit-learn==1.10.0
+streamlit==1.68.0
 pandas
 numpy
-scikit-learn
-streamlit
 pillow
 joblib
+opencv-python-headless
+reportlab
+google-genai
